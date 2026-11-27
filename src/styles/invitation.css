@@ -1503,3 +1503,15 @@
 #portada.hero--comunion .hero__date {
   font-variant-numeric: lining-nums;
 }
+
+/* Marcos más cerca del texto: el bloque entero se centra en la pantalla. */
+.hero--comunion .hero__wreath {
+  min-height: 0;
+}
+.hero--comunion .hero__wreath .hero__inner {
+  margin: 30px 0 26px;
+  transform: none;
+}
+.hero--comunion .hero__frame--bottom {
+  margin-top: 0;
+}
