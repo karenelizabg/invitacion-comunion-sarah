@@ -1250,3 +1250,30 @@
   font-weight: 600;
   letter-spacing: 0.02em;
 }
+
+/* Guirnalda floral sobre el marco de la portada. */
+.hero--comunion .hero__arch {
+  overflow: visible;
+}
+.hero--comunion .hero__garland {
+  position: absolute;
+  left: 50%;
+  top: -96px;
+  width: 152%;
+  transform: translateX(-50%);
+  color: var(--ivory);
+  pointer-events: none;
+}
+
+/* Cada línea del nombre en una sola línea, y letra un poco menor para que quepa. */
+.hero--comunion .hero__name-line {
+  white-space: nowrap;
+}
+.hero--comunion .hero__name-main {
+  font-size: clamp(34px, 9.4vw, 44px);
+}
+/* El texto de arriba se angosta para no tocar la guirnalda. */
+.hero--comunion .hero__eyebrow {
+  max-width: 250px;
+  margin-inline: auto;
+}
