@@ -1933,3 +1933,35 @@
   background: var(--venue-ink);
   border-color: var(--venue-ink);
 }
+
+/* Ubicación: tarjeta más ancha, sin filete interior, papel solo en el óvalo,
+   oliva más suave y botones redondos. */
+#ubicacion.venues {
+  padding-left: 12px;
+  padding-right: 12px;
+  background: #d8c6ec;
+}
+#ubicacion.venues::before {
+  display: none;
+}
+.venue-card {
+  --venue-olive: #7c8653;
+  width: min(100%, 370px);
+}
+.venue-card::before {
+  opacity: 0.5;
+}
+.venue-card::after {
+  display: none;
+}
+.venue-item:first-of-type {
+  margin-top: 10px;
+}
+.venue-item .btn {
+  border-radius: 999px;
+  padding: 11px 26px;
+}
+/* Sin separador entre misa y fiesta: solo un espacio amplio. */
+.venue-item + .venue-item {
+  margin-top: 54px;
+}
