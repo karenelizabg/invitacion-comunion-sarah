@@ -1586,3 +1586,11 @@
 #portada.hero--comunion .hero__date::after {
   width: clamp(16px, 6vw, 26px);
 }
+
+/* Marco un poco más grande y del mismo color que la letra. */
+.hero--comunion .hero__frame {
+  width: 76%;
+}
+#portada.hero--comunion {
+  --hero-flower: var(--hero-ink);
+}
