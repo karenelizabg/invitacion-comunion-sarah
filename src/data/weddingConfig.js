@@ -137,6 +137,20 @@ const weddingConfig = {
     photos: [],
   },
 
+  /* ── Fotos polaroid (debajo del mensaje de bienvenida) ──────────────────── */
+  // Dos fotos. Pon los archivos en public/images/ y pon aquí su ruta.
+  // Si la lista está vacía, se ven dos marcos vacíos (para revisar la composición).
+  polaroids: {
+    title: 'Fotos',
+    photos: [
+      // { src: `${base}images/polaroid-1.jpg`, alt: 'Sarah en el campo', caption: '' },
+      // { src: `${base}images/polaroid-2.jpg`, alt: 'Sarah con flores', caption: '' },
+      // MUESTRA SOLO LOCAL: quitar esta línea y public/images/polaroid-muestra.jpeg antes de subir.
+      { src: `${base}images/polaroid-muestra.jpeg`, alt: 'Muestra 1', caption: '' },
+      { src: `${base}images/polaroid-muestra.jpeg`, alt: 'Muestra 2', caption: '' },
+    ],
+  },
+
   /* ── Confirmación de asistencia ─────────────────────────────────────────── */
   rsvp: {
     title: 'Confirma tu\nasistencia',
@@ -198,6 +212,7 @@ const weddingConfig = {
   sections: {
     opening: true,
     welcome: true,
+    polaroids: true,
     date: false, // Sección "Nuestro día especial" (calendario) quitada a petición de Karen.
     itinerary: false, // Quitado a petición de Karen.
     banner: false,

@@ -3,6 +3,7 @@ import { useRef, useState } from 'react';
 import Opening from './components/Opening';
 import Hero from './components/Hero';
 import Welcome from './components/Welcome';
+import Polaroids from './components/Polaroids';
 import DateSection from './components/DateSection';
 import Itinerary from './components/Itinerary';
 import { Banner, EndPhoto } from './components/Banner';
@@ -23,6 +24,7 @@ import MusicToggle from './components/MusicToggle';
 const SECTIONS = [
   { key: 'hero', tone: 'olive', always: true, Component: Hero },
   { key: 'welcome', tone: 'ivory', Component: Welcome },
+  { key: 'polaroids', tone: 'ivory', Component: Polaroids },
   { key: 'date', tone: 'ivory', Component: DateSection },
   { key: 'banner', tone: 'photo', Component: Banner },
   { key: 'location', tone: 'photo', Component: Location },
