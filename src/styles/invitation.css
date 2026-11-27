@@ -1999,3 +1999,29 @@
 .venue-card .venue-item:first-of-type {
   margin-top: -4%;
 }
+
+/* ═══ Apertura: sobre verde olivo sobre fondo morado ══════════════════════ */
+.opening {
+  background: #4b3466;
+}
+.opening .env {
+  --cream: #7c8653;  /* solapa y bolsillo inferior: verde olivo */
+  --shade: #6f7949;  /* bolsillos laterales */
+  --deep: #5f693d;   /* fondo interior del sobre */
+}
+.opening .env__title,
+.opening .env__hint {
+  color: #f3ecf9;
+}
+/* Texto de la carta que sube, en morado ciruela para que se lea sobre el papel. */
+.opening .env__letter {
+  color: #4b3466;
+  outline-color: rgb(75 52 102 / 0.3);
+}
+/* La carta es de papel claro (no verde) para que el texto morado se lea. */
+.opening .env__letter {
+  background: #fbf7f2 url('/images/papel-textura.jpg') center / cover no-repeat;
+}
+.opening .env__letter-tag {
+  font-weight: 600;
+}
