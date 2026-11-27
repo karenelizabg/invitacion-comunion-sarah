@@ -1631,3 +1631,27 @@
   margin-top: 28px;
   font-style: italic;
 }
+
+/* ═══ Bienvenida: título más chico, mismo ancho para párrafos y nombres ═══ */
+#bienvenida .title__cap {
+  font-size: 54px;
+}
+#bienvenida .title__rest {
+  font-size: 20px;
+}
+#bienvenida .lead,
+#bienvenida .family {
+  width: 100%;
+  max-width: 310px;
+  margin-inline: auto;
+}
+#bienvenida .lead {
+  text-wrap: pretty;
+}
+/* Nombres de papás y padrinos: uno por línea, en cursiva caligráfica. */
+#bienvenida .family__person {
+  display: block;
+  font-family: 'Pinyon Script', 'Snell Roundhand', cursive;
+  font-size: 25px;
+  line-height: 1.3;
+}

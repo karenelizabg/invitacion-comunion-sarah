@@ -16,7 +16,13 @@ export default function Welcome({ config, laceTop, laceBottom }) {
           {welcome.family.map(({ label, value }) => (
             <div className="family__row" key={label}>
               <dt className="family__label">{label}</dt>
-              <dd className="family__value">{value}</dd>
+              <dd className="family__value">
+                {(Array.isArray(value) ? value : [value]).map((person) => (
+                  <span className="family__person" key={person}>
+                    {person}
+                  </span>
+                ))}
+              </dd>
             </div>
           ))}
         </dl>

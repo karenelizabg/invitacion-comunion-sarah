@@ -82,10 +82,9 @@ const weddingConfig = {
         'Me encantaría contar con su presencia en este día tan bonito y especial, y que me acompañen con sus buenos deseos y bendiciones.',
       ],
       family: [
-        { label: 'Mis padres', value: 'Daniela Jahel Covarrubias García y Jesús Benavides Mora' },
-        { label: 'Mis padrinos', value: 'Jazmín Nuñez Benavides y Víctor G. Chavarín Covarrubias' },
+        { label: 'Mis padres', value: ['Daniela Jahel Covarrubias García', 'Jesús Benavides Mora'] },
+        { label: 'Mis padrinos', value: ['Jazmín Nuñez Benavides', 'Víctor G. Chavarín Covarrubias'] },
       ],
-      closing: '¡Espero con mucha ilusión compartir este día con ustedes!',
     },
     date: {
       eyebrow: 'Nuestro día especial',
