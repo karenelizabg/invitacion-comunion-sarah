@@ -1965,3 +1965,24 @@
 .venue-item + .venue-item {
   margin-top: 54px;
 }
+
+/* Tarjeta de papel en beige; "Misa" y "Celebración" en la misma caligrafía que "Ubicación";
+   orden: nombre del momento, lugar, hora y botón. */
+.venue-card {
+  background: #f3ebde;
+}
+.venue-item__label {
+  margin: 0;
+  font-family: 'Pinyon Script', 'Snell Roundhand', cursive;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.venue-item__name {
+  margin-top: 6px;
+}
+.venue-item__time {
+  margin-top: 6px;
+}

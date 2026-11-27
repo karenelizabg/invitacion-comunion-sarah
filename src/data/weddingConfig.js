@@ -54,7 +54,7 @@ const weddingConfig = {
     },
     {
       id: 'celebracion',
-      label: 'Fiesta',
+      label: 'Celebración',
       name: 'Rancho La Cañita',
       address: '',
       time: '15:00',

@@ -25,10 +25,10 @@ export default function Location({ config, laceTop, laceBottom }) {
         </h2>
         {locations.map((place) => (
           <div className="venue-item" key={place.id}>
-            <p className="venue-item__time">{locationTime(event, place)}</p>
             <p className="venue-item__label">{place.label}</p>
             <p className="venue-item__name">{place.name}</p>
             {place.address && <p className="venue-item__address">{place.address}</p>}
+            <p className="venue-item__time">{locationTime(event, place)}</p>
             <Button variant="olive" href={place.mapsUrl} aria-label={`${copy.button}: ${place.name}`}>
               {copy.button}
             </Button>
