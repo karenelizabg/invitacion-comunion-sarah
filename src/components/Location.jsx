@@ -4,7 +4,7 @@ import { locationTime } from '../utils/dates';
 /* Íconos de línea para cada lugar (dibujo propio). */
 function VenueIcon({ type }) {
   const common = {
-    className: 'venue__icon',
+    className: 'venue-item__icon',
     viewBox: '0 0 64 64',
     fill: 'none',
     stroke: 'currentColor',
@@ -42,10 +42,28 @@ function VenueIcon({ type }) {
   );
 }
 
+/* Marco floral de la portada, usado como máscara (el color sale de CSS). */
+const frameStyle = {
+  WebkitMaskImage: `url(${import.meta.env.BASE_URL}images/marco.svg)`,
+  maskImage: `url(${import.meta.env.BASE_URL}images/marco.svg)`,
+};
+
+/* Separador entre misa y fiesta: dos filetes con un rombo al centro. */
+function Divider() {
+  return (
+    <svg className="venue-card__divider" viewBox="0 0 120 12" aria-hidden="true" focusable="false">
+      <path d="M8 6H50M70 6H112" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
+      <path d="M60 1.5 64.5 6 60 10.5 55.5 6Z" fill="currentColor" />
+      <circle cx="47" cy="6" r="1.4" fill="currentColor" />
+      <circle cx="73" cy="6" r="1.4" fill="currentColor" />
+    </svg>
+  );
+}
+
 /**
- * Lugares (misa y fiesta): fondo lila suave y, encima, una tarjeta lila más
- * fuerte con textura de papel; cada una lleva ícono, nombre, lugar, hora y
- * el botón para abrir la ubicación en Maps.
+ * Lugares en una sola tarjeta ovalada larga (arriba y abajo redondos), lila con
+ * textura de papel y el marco floral de la portada arriba y en espejo abajo.
+ * Cada lugar lleva ícono, hora, nombre del momento, lugar y botón a Maps.
  */
 export default function Location({ config, laceTop, laceBottom }) {
   const { event, locations } = config;
@@ -53,19 +71,26 @@ export default function Location({ config, laceTop, laceBottom }) {
 
   return (
     <Section id="ubicacion" tone="ivory" className="venues" laceTop={laceTop} laceBottom={laceBottom} labelledBy="location-title">
-      <h2 id="location-title" className="sr-only">{copy.title}</h2>
-      {locations.map((place) => (
-        <article className="venue" key={place.id}>
-          <VenueIcon type={place.id === 'celebracion' ? 'fiesta' : 'misa'} />
-          <p className="venue__label">{place.label}</p>
-          <p className="venue__name">{place.name}</p>
-          <p className="venue__time">{locationTime(event, place)}</p>
-          {place.address && <p className="venue__address">{place.address}</p>}
-          <Button variant="olive" href={place.mapsUrl} aria-label={`${copy.button}: ${place.name}`}>
-            {copy.button}
-          </Button>
-        </article>
-      ))}
+      <div className="venue-card">
+        <div className="venue-card__frame" style={frameStyle} aria-hidden="true" />
+        <h2 id="location-title" className="venue-card__title">
+          {copy.title}
+        </h2>
+        {locations.map((place, i) => (
+          <div className="venue-item" key={place.id}>
+            {i > 0 && <Divider />}
+            <VenueIcon type={place.id === 'celebracion' ? 'fiesta' : 'misa'} />
+            <p className="venue-item__time">{locationTime(event, place)}</p>
+            <p className="venue-item__label">{place.label}</p>
+            <p className="venue-item__name">{place.name}</p>
+            {place.address && <p className="venue-item__address">{place.address}</p>}
+            <Button variant="olive" href={place.mapsUrl} aria-label={`${copy.button}: ${place.name}`}>
+              {copy.button}
+            </Button>
+          </div>
+        ))}
+        <div className="venue-card__frame venue-card__frame--bottom" style={frameStyle} aria-hidden="true" />
+      </div>
     </Section>
   );
 }

@@ -46,7 +46,7 @@ const weddingConfig = {
     {
       id: 'ceremonia',
       label: 'Misa',
-      name: 'Parroquia Señor De La Misericordia',
+      name: 'Parroquia Señor de la Misericordia',
       address: '',
       time: 'event',
       photo: '',
