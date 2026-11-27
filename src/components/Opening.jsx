@@ -52,7 +52,6 @@ export default function Opening({ config, onOpen, onReveal }) {
           <div className="env__lace env__lace--left" />
           <div className="env__lace env__lace--right" />
         </div>
-        <img className="env__seal" src={`${import.meta.env.BASE_URL}images/sello.webp`} alt="" decoding="async" />
         <img className="env__flowers" src={`${import.meta.env.BASE_URL}images/flores.webp`} alt="" decoding="async" />
         {/* Toda la superficie del sobre es el botón de abrir. */}
         <button type="button" className="env__hit" onClick={open} aria-label={opening.button} />
