@@ -1594,3 +1594,13 @@
 #portada.hero--comunion {
   --hero-flower: var(--hero-ink);
 }
+
+/* Fondo de papel con flores en relieve (foto de Karen), teñido de lila con "multiply". */
+#portada.hero--comunion {
+  background-color: #f0e6f9;
+  background-image: url('/images/papel-flores.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: multiply;
+}
