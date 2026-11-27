@@ -4,8 +4,8 @@ export default function Welcome({ config, laceTop, laceBottom }) {
   const { welcome } = config.content;
 
   return (
-    <Section id="bienvenida" tone="ivory" laceTop={laceTop} laceBottom={laceBottom} labelledBy="welcome-title">
-      <SectionTitle id="welcome-title" text={welcome.title} />
+    <Section id="bienvenida" tone="ivory" laceTop={laceTop} laceBottom={laceBottom} labelledBy={welcome.title ? 'welcome-title' : undefined}>
+      {welcome.title && <SectionTitle id="welcome-title" text={welcome.title} />}
       {(welcome.paragraphs ?? [welcome.text]).filter(Boolean).map((para) => (
         <p className="lead" key={para}>
           {para}

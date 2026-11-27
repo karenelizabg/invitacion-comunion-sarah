@@ -75,7 +75,7 @@ const weddingConfig = {
       date: '19 · Diciembre · 2026',
     },
     welcome: {
-      title: 'Queridos familiares\ny amigos',
+      title: '', // Sin título (Karen lo quitó).
       // Texto de la familia (palabra por palabra).
       paragraphs: [
         'Con mucha alegría quiero invitarlos a compartir conmigo un momento muy especial en mi vida: mi Primera Comunión, en la que recibiré por primera vez a Jesús en mi corazón.',
