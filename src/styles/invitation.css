@@ -2102,3 +2102,126 @@
 .section.polaroids-section::before {
   content: none;
 }
+
+/* ═══ Portada lila (según la maqueta de Karen): fondo lila con textura, flores en las
+   esquinas y óvalo de doble línea con el texto al centro. ═══════════════════════ */
+.section.hero--lila {
+  position: relative;
+  overflow: hidden;
+  background: #dcd3e8;
+  color: #8e6cb0;
+  padding: 72px 20px 84px;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section.hero--lila::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--paper);
+  background-size: 520px 520px;
+  mix-blend-mode: overlay;
+  opacity: 0.25;
+  pointer-events: none;
+}
+.section.hero--lila .section__inner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__flor {
+  position: absolute;
+  width: 46%;
+  aspect-ratio: 2306 / 1055;
+  background-color: #9b7bb8;
+  opacity: 0.55;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  pointer-events: none;
+}
+.hero__flor--tl { top: 2%; left: -8%; transform: rotate(-12deg); }
+.hero__flor--tr { top: 2%; right: -8%; transform: rotate(12deg) scaleX(-1); }
+.hero__flor--bl { bottom: 2%; left: -8%; transform: rotate(12deg) scaleY(-1); }
+.hero__flor--br { bottom: 2%; right: -8%; transform: rotate(-12deg) scale(-1, -1); }
+
+.hero__oval {
+  position: relative;
+  z-index: 1;
+  width: min(84vw, 340px);
+  aspect-ratio: 0.66;
+  border: 2px solid #8e6cb0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(220 211 232 / 0.6);
+}
+.hero__oval::before {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  border: 1px solid #8e6cb0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero--lila .hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 14%;
+  color: #8e6cb0;
+}
+.hero--lila .hero__top {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  max-width: 200px;
+}
+.hero--lila .hero__title {
+  margin: 14px 0 0;
+  font-weight: 400;
+  line-height: 0.9;
+}
+.hero--lila .hero__title-script {
+  display: block;
+  font-family: var(--font-script);
+  font-size: clamp(54px, 15vw, 66px);
+  color: #8e6cb0;
+}
+.hero--lila .hero__sub {
+  margin: 8px 0 0;
+  font-family: var(--font-serif);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.hero--lila .hero__name {
+  margin: 14px 0 0;
+  font-family: var(--font-names);
+  font-size: clamp(36px, 10vw, 46px);
+  line-height: 1.05;
+}
+.hero--lila .hero__surnames {
+  margin: 6px 0 0;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.hero--lila .hero__date {
+  margin: 18px 0 0;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
