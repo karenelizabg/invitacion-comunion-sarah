@@ -1995,3 +1995,7 @@
   background: #fdfbf8;
   box-shadow: 0 16px 36px -18px rgb(0 0 0 / 0.45);
 }
+/* Sin el título "Ubicación" visible: "Misa" sube un poco hacia el arco. */
+.venue-card .venue-item:first-of-type {
+  margin-top: -4%;
+}

@@ -20,7 +20,7 @@ export default function Location({ config, laceTop, laceBottom }) {
     <Section id="ubicacion" tone="ivory" className="venues" laceTop={laceTop} laceBottom={laceBottom} labelledBy="location-title">
       <div className="venue-card">
         <div className="venue-card__frame" style={frameStyle} aria-hidden="true" />
-        <h2 id="location-title" className="venue-card__title">
+        <h2 id="location-title" className="sr-only">
           {copy.title}
         </h2>
         {locations.map((place) => (
