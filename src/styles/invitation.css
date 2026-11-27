@@ -1356,3 +1356,49 @@
   align-items: center;
   justify-content: center;
 }
+
+/* ═══ Portada v3: marco floral (SVG de Karen) arriba y en espejo abajo ════ */
+.hero--comunion .hero__wreath {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 420px);
+}
+.hero--comunion .hero__frame {
+  width: 100%;
+  aspect-ratio: 2306 / 1055;
+  background-color: var(--ivory);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  pointer-events: none;
+}
+.hero--comunion .hero__frame--bottom {
+  transform: scaleY(-1);
+}
+.hero--comunion .hero__wreath .hero__inner {
+  position: relative;
+  z-index: 1;
+  /* La cruz se mete dentro del arco de arriba. */
+  margin: -21% 0 2%;
+  padding: 0 12%;
+}
+.hero--comunion .hero__eyebrow {
+  max-width: 220px;
+  white-space: pre-line;
+}
+.hero--comunion .hero__wreath .hero__name-main {
+  margin-top: 18px;
+  font-size: clamp(52px, 16vw, 64px);
+  line-height: 1;
+}
+.hero--comunion .hero__surnames {
+  display: block;
+  margin-top: 8px;
+  font-size: clamp(22px, 6.6vw, 27px);
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}

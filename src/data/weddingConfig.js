@@ -66,12 +66,11 @@ const weddingConfig = {
   /* ── Textos de las secciones ────────────────────────────────────────────── */
   content: {
     hero: {
-      eyebrow: 'Acompáñame a celebrar\nnuestra primera comunión',
+      eyebrow: 'Acompáñame en mi\nprimera comunión',
       subtitle: '',
-      // Nombre completo en dos líneas (solo en la portada).
-      nameLines: ['Sarah Benavides', 'Covarrubias'],
-      // Datos bajo el nombre (dentro de la guirnalda de abajo).
-      details: ['19 de diciembre del 2026', 'Misa a las 12:00 hrs', 'Parroquia Señor', 'de la Misericordia'],
+      // Nombre grande y, debajo, los dos apellidos en una línea (solo en la portada).
+      name: 'Sarah',
+      surnames: 'Benavides Covarrubias',
     },
     welcome: {
       title: 'Queridos familiares\ny amigos',
