@@ -1402,3 +1402,11 @@
   letter-spacing: 0.03em;
   white-space: nowrap;
 }
+
+/* Marcos más pequeños (78 % del ancho); la cruz sigue dentro del arco. */
+.hero--comunion .hero__frame {
+  width: 78%;
+}
+.hero--comunion .hero__wreath .hero__inner {
+  margin: -15% 0 2%;
+}
