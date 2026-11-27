@@ -199,7 +199,7 @@ const weddingConfig = {
   sections: {
     opening: true,
     welcome: true,
-    date: true,
+    date: false, // Sección "Nuestro día especial" (calendario) quitada a petición de Karen.
     itinerary: true,
     banner: false,
     location: true,
