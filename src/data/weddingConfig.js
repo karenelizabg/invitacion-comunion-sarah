@@ -76,12 +76,16 @@ const weddingConfig = {
     },
     welcome: {
       title: 'Queridos familiares\ny amigos',
-      text: 'Con mucha alegría queremos compartir con ustedes un día muy especial: la primera comunión de Sarah. Nos encantará contar con su presencia en este momento tan importante.',
-      // Datos de la familia que se muestran debajo del texto.
-      family: [
-        { label: 'Papás', value: 'Daniela Jahel Covarrubias García y Jesús Benavides Mora' },
-        { label: 'Padrinos', value: 'Jazmín Nuñez Benavides y Víctor G. Chavarín Covarrubias' },
+      // Texto de la familia (palabra por palabra).
+      paragraphs: [
+        'Con mucha alegría quiero invitarlos a compartir conmigo un momento muy especial en mi vida: mi Primera Comunión, en la que recibiré por primera vez a Jesús en mi corazón.',
+        'Me encantaría contar con su presencia en este día tan bonito y especial, y que me acompañen con sus buenos deseos y bendiciones.',
       ],
+      family: [
+        { label: 'Mis padres', value: 'Daniela Jahel Covarrubias García y Jesús Benavides Mora' },
+        { label: 'Mis padrinos', value: 'Jazmín Nuñez Benavides y Víctor G. Chavarín Covarrubias' },
+      ],
+      closing: '¡Espero con mucha ilusión compartir este día con ustedes!',
     },
     date: {
       eyebrow: 'Nuestro día especial',

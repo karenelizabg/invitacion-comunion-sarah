@@ -1622,3 +1622,12 @@
   opacity: 0.55;
   pointer-events: none;
 }
+
+/* Bienvenida: párrafos separados y frase final destacada. */
+#bienvenida .lead + .lead {
+  margin-top: 14px;
+}
+#bienvenida .welcome__closing {
+  margin-top: 28px;
+  font-style: italic;
+}

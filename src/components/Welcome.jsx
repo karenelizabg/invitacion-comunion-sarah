@@ -6,7 +6,11 @@ export default function Welcome({ config, laceTop, laceBottom }) {
   return (
     <Section id="bienvenida" tone="ivory" laceTop={laceTop} laceBottom={laceBottom} labelledBy="welcome-title">
       <SectionTitle id="welcome-title" text={welcome.title} />
-      <p className="lead">{welcome.text}</p>
+      {(welcome.paragraphs ?? [welcome.text]).filter(Boolean).map((para) => (
+        <p className="lead" key={para}>
+          {para}
+        </p>
+      ))}
       {welcome.family?.length > 0 && (
         <dl className="family">
           {welcome.family.map(({ label, value }) => (
@@ -17,6 +21,7 @@ export default function Welcome({ config, laceTop, laceBottom }) {
           ))}
         </dl>
       )}
+      {welcome.closing && <p className="lead welcome__closing">{welcome.closing}</p>}
     </Section>
   );
 }
