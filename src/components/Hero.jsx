@@ -35,8 +35,8 @@ export default function Hero({ config, held }) {
     <Section id="portada" tone="ivory" held={held} className="hero hero--comunion" labelledBy="hero-title">
       <div className="hero__wreath">
         <div className="hero__frame hero__frame--top" style={frameStyle} aria-hidden="true" />
+        <Cross />
         <div className="hero__inner">
-          <Cross />
           <p className="hero__eyebrow">{hero.eyebrow}</p>
           <h1 id="hero-title" className="hero__name-main" aria-label={fullName}>
             <span className="hero__name-line" aria-hidden="true">{name}</span>

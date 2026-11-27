@@ -1410,3 +1410,55 @@
 .hero--comunion .hero__wreath .hero__inner {
   margin: -15% 0 2%;
 }
+
+/* ═══ Portada v4 (según la maqueta de Karen) ═══════════════════════════════
+   Marco arriba y abajo en los extremos, cruz bajo el arco, texto al centro y
+   fondo morado con manchas suaves de papel. */
+#portada.hero--comunion {
+  background-color: #3a2945;
+  background-image:
+    radial-gradient(ellipse 60% 40% at 25% 30%, rgb(255 255 255 / 0.05), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 78% 62%, rgb(255 255 255 / 0.04), transparent 70%),
+    radial-gradient(ellipse 70% 35% at 50% 92%, rgb(0 0 0 / 0.12), transparent 70%);
+  padding: 28px 10px 64px;
+}
+.hero--comunion .hero__wreath {
+  min-height: calc(100svh - 120px);
+  justify-content: flex-start;
+}
+.hero--comunion .hero__frame {
+  width: 68%;
+  flex: none;
+}
+.hero--comunion .hero__frame--bottom {
+  margin-top: auto;
+}
+.hero--comunion .hero__wreath > .hero__cross {
+  width: 22px;
+  height: 34px;
+  margin: 2px 0 0;
+  color: var(--ivory);
+  flex: none;
+}
+.hero--comunion .hero__wreath .hero__inner {
+  margin: auto 0 0;
+  padding: 0 4%;
+  transform: translateY(-14%);
+}
+.hero--comunion .hero__wreath .hero__eyebrow {
+  max-width: none;
+  white-space: nowrap;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+.hero--comunion .hero__wreath .hero__name-main {
+  margin-top: 10px;
+  font-size: clamp(54px, 16vw, 64px);
+}
+.hero--comunion .hero__wreath .hero__surnames {
+  margin-top: 4px;
+  font-size: clamp(22px, 6.8vw, 27px);
+  letter-spacing: 0.06em;
+}

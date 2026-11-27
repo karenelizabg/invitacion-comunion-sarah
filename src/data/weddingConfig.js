@@ -66,7 +66,7 @@ const weddingConfig = {
   /* ── Textos de las secciones ────────────────────────────────────────────── */
   content: {
     hero: {
-      eyebrow: 'Acompáñame en mi\nprimera comunión',
+      eyebrow: 'Mi primera comunión',
       subtitle: '',
       // Nombre grande y, debajo, los dos apellidos en una línea (solo en la portada).
       name: 'Sarah',
