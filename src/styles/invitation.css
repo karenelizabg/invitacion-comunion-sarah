@@ -1484,3 +1484,8 @@
 #portada.hero--comunion .hero__frame {
   background-color: #9b7fc2;
 }
+
+/* Texto y cruz también en lila (un tono más profundo que las flores para que se lea sobre blanco). */
+#portada.hero--comunion {
+  --hero-ink: #8a6cb5;
+}
