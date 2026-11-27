@@ -1655,3 +1655,26 @@
   font-size: 25px;
   line-height: 1.3;
 }
+
+/* Bienvenida centrada: espacio arriba parejo con el de abajo. */
+#bienvenida {
+  padding-top: 60px;
+}
+/* Texto en Cormorant Garamond (más fina y bonita que Forum), igual que la portada. */
+#bienvenida .lead {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.38;
+  color: #4b3466;
+}
+#bienvenida .family__label {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: #7d62a6;
+}
+#bienvenida .family__person {
+  color: #4b3466;
+}
