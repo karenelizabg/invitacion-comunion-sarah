@@ -1604,3 +1604,21 @@
   background-repeat: no-repeat;
   background-blend-mode: multiply;
 }
+
+/* Fondo: lila liso + textura de papel (foto de Karen) encima, suave y transparente. */
+#portada.hero--comunion {
+  position: relative;
+  isolation: isolate;
+  background-color: #ebe1f5;
+  background-image: none;
+}
+#portada.hero--comunion::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('/images/papel-textura.jpg') center / cover no-repeat;
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  pointer-events: none;
+}
