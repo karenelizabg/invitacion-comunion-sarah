@@ -71,6 +71,8 @@ const weddingConfig = {
       // Nombre grande y, debajo, los dos apellidos en una línea (solo en la portada).
       name: 'Sarah',
       surnames: 'Benavides Covarrubias',
+      // Fecha bajo los apellidos.
+      date: '19 de diciembre de 2026',
     },
     welcome: {
       title: 'Queridos familiares\ny amigos',

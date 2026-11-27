@@ -1489,3 +1489,17 @@
 #portada.hero--comunion {
   --hero-ink: #8a6cb5;
 }
+
+/* Fecha bajo los apellidos, en el mismo estilo que "Mi primera comunión". */
+#portada.hero--comunion .hero__date {
+  margin: 22px 0 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hero-ink);
+}
+#portada.hero--comunion .hero__date {
+  font-variant-numeric: lining-nums;
+}

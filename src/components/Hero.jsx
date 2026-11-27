@@ -44,6 +44,7 @@ export default function Hero({ config, held }) {
               <span className="hero__surnames" aria-hidden="true">{hero.surnames}</span>
             )}
           </h1>
+          {hero.date && <p className="hero__date">{hero.date}</p>}
         </div>
         <div className="hero__frame hero__frame--bottom" style={frameStyle} aria-hidden="true" />
       </div>
