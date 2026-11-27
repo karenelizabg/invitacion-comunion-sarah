@@ -49,7 +49,7 @@ const weddingConfig = {
       name: 'Parroquia Señor De La Misericordia',
       address: '',
       time: 'event',
-      photo: `${base}images/parroquia.jpg`,
+      photo: '',
       mapsUrl: 'https://www.google.com/maps/place/Parroquia+Señor+de+la+Misericordia/@19.765318,-104.374461,17z/data=!3m1!4b1!4m6!3m5!1s0x842455e7ad655737:0x811b05257b34745a!8m2!3d19.765313!4d-104.3695901!16s%2Fg%2F1tlbjwnl',
     },
     {
@@ -93,7 +93,7 @@ const weddingConfig = {
       title: 'Ubicación',
       lead: 'Los esperamos en:',
       hint: 'Encuéntranos aquí',
-      button: 'Ver en el mapa',
+      button: 'Ver ubicación',
     },
     closing: {
       title: 'Gracias',
