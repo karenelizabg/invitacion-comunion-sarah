@@ -1678,3 +1678,9 @@
 #bienvenida .family__person {
   color: #4b3466;
 }
+
+/* Sin encaje en ninguna parte: ni entre secciones ni en la solapa del sobre. */
+.lace,
+.env__lace {
+  display: none;
+}

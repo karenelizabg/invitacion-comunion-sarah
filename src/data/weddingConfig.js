@@ -199,10 +199,10 @@ const weddingConfig = {
     opening: true,
     welcome: true,
     date: false, // Sección "Nuestro día especial" (calendario) quitada a petición de Karen.
-    itinerary: true,
+    itinerary: false, // Quitado a petición de Karen.
     banner: false,
     location: true,
-    dressCode: true,
+    dressCode: false, // Quitado a petición de Karen.
     gallery: false,
     rsvp: true,
     gifts: false,

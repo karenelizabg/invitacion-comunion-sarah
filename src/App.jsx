@@ -73,14 +73,10 @@ export default function App({ config }) {
           </>
         )}
 
-        {active.map(({ key, tone, plainAfter = [], Component }, i) => {
-          const prev = active[i - 1];
-          const next = active[i + 1];
-          const ivory = tone === 'ivory';
-          const laceTop = ivory && prev && prev.tone !== 'ivory' && !plainAfter.includes(prev.key);
-          const laceBottom = ivory && next && next.tone !== 'ivory' && !next.plainAfter?.includes(key);
-          return <Component key={key} config={config} held={!revealed} laceTop={Boolean(laceTop)} laceBottom={Boolean(laceBottom)} />;
-        })}
+        {/* Sin encaje en toda la invitación (Karen lo pidió). */}
+        {active.map(({ key, Component }) => (
+          <Component key={key} config={config} held={!revealed} laceTop={false} laceBottom={false} />
+        ))}
         <footer className="credit">{config.credit}</footer>
       </main>
     </>
