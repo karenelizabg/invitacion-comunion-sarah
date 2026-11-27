@@ -72,7 +72,7 @@ const weddingConfig = {
       name: 'Sarah',
       surnames: 'Benavides Covarrubias',
       // Fecha bajo los apellidos.
-      date: '19 de diciembre de 2026',
+      date: '19 · Diciembre · 2026',
     },
     welcome: {
       title: 'Queridos familiares\ny amigos',

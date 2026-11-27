@@ -1515,3 +1515,74 @@
 .hero--comunion .hero__frame--bottom {
   margin-top: 0;
 }
+
+/* ═══ Portada final: lila suave, texto ciruela, nombre caligráfico ═══════ */
+#portada.hero--comunion {
+  --hero-ink: #4b3466;      /* ciruela: texto y cruz, buen contraste sobre lila */
+  --hero-flower: #7d62a6;   /* lila profundo para las flores */
+  background-color: #e9dff3;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 42%, rgb(255 255 255 / 0.55), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 15% 90%, rgb(201 182 224 / 0.45), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 85% 8%, rgb(201 182 224 / 0.4), transparent 70%);
+}
+#portada.hero--comunion .hero__frame {
+  background-color: var(--hero-flower);
+}
+/* Cruz un poco más arriba, metida en el arco. */
+.hero--comunion .hero__wreath > .hero__cross {
+  margin-top: -18px;
+}
+#portada.hero--comunion .hero__eyebrow {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+}
+/* Nombre en caligrafía elegante. */
+#portada.hero--comunion .hero__name-line {
+  font-family: 'Pinyon Script', 'Snell Roundhand', cursive;
+  font-weight: 400;
+  font-size: clamp(66px, 20vw, 80px);
+  line-height: 1.05;
+  letter-spacing: 0;
+  padding: 0 0.1em;
+}
+#portada.hero--comunion .hero__surnames {
+  font-weight: 600;
+  margin-top: 2px;
+}
+/* Fecha más gruesa, con filetes a los lados. */
+#portada.hero--comunion .hero__date {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
+}
+#portada.hero--comunion .hero__date::before,
+#portada.hero--comunion .hero__date::after {
+  content: '';
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+/* Cruz apenas más grande. */
+.hero--comunion .hero__wreath > .hero__cross {
+  width: 26px;
+  height: 40px;
+}
+/* La fecha nunca se parte en dos líneas; se achica un poco en celulares angostos. */
+#portada.hero--comunion .hero__date {
+  white-space: nowrap;
+  font-size: clamp(14px, 4.6vw, 17px);
+  letter-spacing: 0.13em;
+  gap: 10px;
+}
+#portada.hero--comunion .hero__date::before,
+#portada.hero--comunion .hero__date::after {
+  width: clamp(16px, 6vw, 26px);
+}
