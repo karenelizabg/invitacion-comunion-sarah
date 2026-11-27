@@ -1986,3 +1986,8 @@
 .venue-item__time {
   margin-top: 6px;
 }
+
+/* Ubicación: fondo de la sección en blanco (la tarjeta sigue beige con papel). */
+#ubicacion.venues {
+  background: #ffffff;
+}
