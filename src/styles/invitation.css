@@ -1986,3 +1986,12 @@
 .venue-item__time {
   margin-top: 6px;
 }
+
+/* Ubicación: fondo morado ciruela (el de las letras de la portada) y óvalo blanquito con papel. */
+#ubicacion.venues {
+  background: #4b3466;
+}
+.venue-card {
+  background: #fdfbf8;
+  box-shadow: 0 16px 36px -18px rgb(0 0 0 / 0.45);
+}
