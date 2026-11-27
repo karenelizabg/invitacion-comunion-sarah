@@ -1479,3 +1479,8 @@
 #portada.hero--comunion .hero__surnames {
   color: var(--hero-ink);
 }
+
+/* Flores de los marcos en lila; cruz y textos siguen en morado oscuro. */
+#portada.hero--comunion .hero__frame {
+  background-color: #9b7fc2;
+}
