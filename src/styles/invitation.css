@@ -1277,3 +1277,82 @@
   max-width: 250px;
   margin-inline: auto;
 }
+
+/* ═══ Portada v2: la guirnalda es el marco (sin líneas de arco) ═══════════ */
+#portada.hero--comunion {
+  padding: 40px 10px 56px;
+  overflow: hidden;
+}
+.hero--comunion .hero__wreath {
+  position: relative;
+  width: min(100%, 420px);
+  margin: 0 auto;
+}
+.hero--comunion .hero__wreath .hero__garland {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  transform: none;
+  color: var(--ivory);
+  pointer-events: none;
+}
+.hero--comunion .hero__wreath .hero__inner {
+  position: relative;
+  padding: 26% 13% 0;
+}
+.hero--comunion .hero__wreath .hero__name-main {
+  font-size: clamp(30px, 9vw, 40px);
+}
+
+/* Guirnalda de abajo: la misma, reflejada en vertical. */
+.hero--comunion .hero__wreath .hero__garland--bottom {
+  top: auto;
+  bottom: 0;
+  transform: scaleY(-1);
+}
+.hero--comunion .hero__wreath .hero__inner {
+  padding-bottom: 30%;
+}
+.hero--comunion .hero__details {
+  margin-top: 22px;
+  font-family: var(--font-serif);
+  color: var(--ivory);
+  text-align: center;
+}
+.hero--comunion .hero__details p {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  line-height: 1.7;
+  text-transform: uppercase;
+}
+.hero--comunion .hero__details p:first-child {
+  font-size: 17px;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+/* La portada usa todo el ancho disponible para que la guirnalda y el texto respiren. */
+.hero--comunion .section__inner {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+.hero--comunion .hero__details p {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+.hero--comunion .hero__details p:first-child {
+  font-size: 16px;
+  letter-spacing: 0.06em;
+}
+/* Centrar el marco en la altura de la pantalla. */
+.hero--comunion .section__inner {
+  height: auto;
+  min-height: calc(100svh - 96px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

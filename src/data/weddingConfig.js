@@ -70,6 +70,8 @@ const weddingConfig = {
       subtitle: '',
       // Nombre completo en dos líneas (solo en la portada).
       nameLines: ['Sarah Benavides', 'Covarrubias'],
+      // Datos bajo el nombre (dentro de la guirnalda de abajo).
+      details: ['19 de diciembre del 2026', 'Misa a las 12:00 hrs', 'Parroquia Señor', 'de la Misericordia'],
     },
     welcome: {
       title: 'Queridos familiares\ny amigos',
