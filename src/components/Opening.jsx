@@ -1,4 +1,3 @@
-import { getPasses } from '../utils/passes';
 import { useEffect, useState } from 'react';
 import { coupleLabel } from '../utils/dates';
 
@@ -11,7 +10,6 @@ import { coupleLabel } from '../utils/dates';
 export default function Opening({ config, onOpen, onReveal }) {
   const [phase, setPhase] = useState('closed');
   const { couple, opening } = config;
-  const passes = getPasses(config.content.rsvp.passes);
 
   useEffect(() => {
     if (phase === 'gone') return undefined;
@@ -56,7 +54,6 @@ export default function Opening({ config, onOpen, onReveal }) {
         </div>
         <div className="env__seal" aria-hidden="true">
           <img className="env__seal-img" src={`${import.meta.env.BASE_URL}images/rsvp-sello.png`} alt="" />
-          <span className="env__seal-num">{passes}</span>
         </div>
         {/* Toda la superficie del sobre es el botón de abrir. */}
         <button type="button" className="env__hit" onClick={open} aria-label={opening.button} />
