@@ -50,6 +50,8 @@ export default function App({ config }) {
     const el = audio.current;
     if (!el) return;
     el.volume = music.volume;
+    // Empieza desde el segundo indicado (music.startAt) en cada apertura.
+    el.currentTime = music.startAt ?? 0;
     el.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
   };
   const toggleMusic = () => {
@@ -77,9 +79,8 @@ export default function App({ config }) {
 
         {/* Sin encaje en toda la invitación (Karen lo pidió). */}
         {active.map(({ key, Component }) => (
-          <Component key={key} config={config} held={!revealed} laceTop={false} laceBottom={false} />
+          <Component key={key} config={config} held={!revealed} laceTop={key === 'welcome' || key === 'closing'} laceBottom={key === 'welcome'} />
         ))}
-        <footer className="credit">{config.credit}</footer>
       </main>
     </>
   );

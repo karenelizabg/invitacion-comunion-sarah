@@ -1,28 +1,42 @@
 import { Section, SectionTitle, Button } from './ui';
-import { coupleLabel, fill, formatDeadline, formatLongDate, formatTime } from '../utils/dates';
-
 export default function RSVP({ config, laceTop, laceBottom }) {
-  const { rsvp, event, couple } = config;
+  const { rsvp } = config;
 
   const phone = rsvp.whatsapp.replace(/\D/g, '');
-  const text = fill(rsvp.whatsappMessage, {
-    couple: coupleLabel(couple),
-    date: formatLongDate(event),
-    time: formatTime(event),
-  });
-  // WhatsApp si hay número; si no, el formulario; si no hay ninguno, el botón queda inactivo.
-  const href = phone ? `https://wa.me/${phone}?text=${encodeURIComponent(text)}` : rsvp.formUrl;
+  // WhatsApp sin mensaje precargado si hay número; si no, el formulario; si no hay ninguno, el botón queda inactivo.
+  const href = phone ? `https://wa.me/${phone}` : rsvp.formUrl;
 
+  const base = import.meta.env.BASE_URL;
   return (
-    <Section id="confirmacion" tone="olive" className="rsvp" laceTop={laceTop} laceBottom={laceBottom} labelledBy="rsvp-title">
-      <SectionTitle id="rsvp-title" text={rsvp.title} />
-      <p className="lead lead--light">
-        {rsvp.message} {rsvp.deadlineLead}{' '}
-        <time dateTime={rsvp.deadline}>{formatDeadline(event, rsvp.deadline)}</time>.
-      </p>
-      <Button variant="light" href={href || undefined} disabled={!href}>
-        {rsvp.button}
-      </Button>
+    <Section id="confirmacion" tone="ivory" className="rsvp rsvp--sobre" laceTop={laceTop} laceBottom={laceBottom} labelledBy="rsvp-title">
+      {/* Capas del sobre (todas del mismo lienzo): sobre abierto, encaje y tarjeta. */}
+      <div className="rsvp__stage">
+        <img className="rsvp__layer rsvp__envelope" src={`${base}images/rsvp-sobre-recorte.png`} alt="" aria-hidden="true" />
+        {/* Flores blancas sobre la esquina inferior izquierda del sobre (debajo de la tarjeta). */}
+        <img className="rsvp__flowers" src={`${base}images/nuevaflor.png`} alt="" aria-hidden="true" />
+        {/* Encaje y tarjeta forman un solo componente, bajado 40 px sobre el sobre. */}
+        <div className="rsvp__set">
+          <img className="rsvp__lace" src={`${base}images/rsvp-encaje-horizontal.png`} alt="" aria-hidden="true" />
+        <div className="rsvp__card">
+          <SectionTitle id="rsvp-title" className="rsvp__title" text={rsvp.title} />
+          {rsvp.lead && (
+            <p className="rsvp__lead">
+              {rsvp.lead}
+              {rsvp.leadStrong && (
+                <>
+                  <br />
+                  <span className="rsvp__lead-strong">{rsvp.leadStrong}</span>
+                </>
+              )}
+            </p>
+          )}
+          <Button variant="light" href={href || undefined} disabled={!href}>
+            {rsvp.button}
+          </Button>
+        </div>
+        <img className="rsvp__seal" src={`${base}images/rsvp-sello.png`} alt="" aria-hidden="true" />
+        </div>
+      </div>
     </Section>
   );
 }

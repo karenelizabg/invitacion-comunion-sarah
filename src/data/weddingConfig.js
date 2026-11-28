@@ -45,7 +45,7 @@ const weddingConfig = {
   locations: [
     {
       id: 'ceremonia',
-      label: 'Misa',
+      label: 'Ceremonia',
       name: 'Parroquia Señor de la Misericordia',
       address: '',
       time: 'event',
@@ -66,21 +66,20 @@ const weddingConfig = {
   /* ── Textos de las secciones ────────────────────────────────────────────── */
   content: {
     hero: {
-      top: 'Con gratitud a Hashem', // Línea pequeña arriba del título.
-      eyebrow: 'Mi primera comunión', // Título grande en caligrafía.
+      top: 'Sean bienvenidos a', // Línea pequeña arriba del título (vacía = no se muestra).
+      eyebrow: 'Mi primera comunión', // Título en mayúsculas (vacío = no se muestra).
       subtitle: '',
       // Nombre grande y, debajo, los dos apellidos en una línea (solo en la portada).
       name: 'Sarah',
-      surnames: 'Benavides Covarrubias',
+      surnames: '', // Apellidos en caligrafía (vacío = no se muestran).
       // Fecha bajo los apellidos.
       date: '19 · Diciembre · 2026',
     },
     welcome: {
-      title: '', // Sin título (Karen lo quitó).
+      title: 'Queridos familiares y amigos!', // Título con inicial caligráfica, arriba del párrafo.
       // Texto de la familia (palabra por palabra).
       paragraphs: [
         'Con mucha alegría quiero invitarlos a compartir conmigo un momento muy especial en mi vida: mi Primera Comunión, en la que recibiré por primera vez a Jesús en mi corazón.',
-        'Me encantaría contar con su presencia en este día tan bonito y especial, y que me acompañen con sus buenos deseos y bendiciones.',
       ],
       family: [
         { label: 'Mis padres', value: ['Daniela Jahel Covarrubias García', 'Jesús Benavides Mora'] },
@@ -98,8 +97,9 @@ const weddingConfig = {
     },
     closing: {
       title: 'Gracias',
-      text: 'Gracias por acompañarnos en este día tan especial. Su presencia es el mejor regalo.',
+      text: 'Con alegría en mi corazón, me preparo para recibir a Jesús y vivir un momento lleno de fe y bendiciones',
       countdownLabel: 'Faltan',
+      signature: 'Con amor Sarah',
       countdownUnits: { days: 'días', hours: 'horas', minutes: 'min', seconds: 'seg' },
       countdownDone: '¡Hoy es el gran día!',
     },
@@ -154,12 +154,14 @@ const weddingConfig = {
 
   /* ── Confirmación de asistencia ─────────────────────────────────────────── */
   rsvp: {
-    title: 'Confirma tu\nasistencia',
+    title: 'Confirma asistencia',
+    lead: 'Me daría mucha alegría contar con tu presencia.',
+    leadStrong: '',
     message: 'Queremos que este día sea inolvidable, por eso te pedimos confirmar tu asistencia',
     // Fecha límite (AAAA-MM-DD). PROVISIONAL: confirmar con la familia.
     deadline: '2026-12-12',
     deadlineLead: 'antes del',
-    button: 'Confirmar asistencia',
+    button: 'Confirma tu asistencia',
     // WhatsApp para confirmar (52 + 10 dígitos).
     whatsapp: '523171049801',
     formUrl: '',
@@ -174,12 +176,13 @@ const weddingConfig = {
   },
 
   /* ── Crédito (último renglón de la invitación) ──────────────────────────── */
-  credit: 'Hecho por AMORE',
+  credit: '@hazloamore',
 
   /* ── Música (desactivada) ───────────────────────────────────────────────── */
   music: {
-    enabled: false,
-    src: '',
+    enabled: true,
+    src: 'audio/musica.mp3',
+    startAt: 15,
     volume: 0.5,
     loop: true,
     labelOn: 'Música: sí',
@@ -199,7 +202,7 @@ const weddingConfig = {
       brown: '#6B5A7C',
       ink: '#3A3142',
       mauve: '#8E5674', // Color de la portada (marco, cruz y nombre).
-      outer: '#EDE5D8', // Beige: fondo fuera de la columna y de la pantalla de apertura.
+      outer: '#F4F2F7', // Blanco grisáceo lila: fondo fuera de la columna y de la pantalla de apertura.
     },
     fonts: {
       names: 'Parfumerie Script',
@@ -213,7 +216,7 @@ const weddingConfig = {
   sections: {
     opening: true,
     welcome: true,
-    polaroids: true,
+    polaroids: false, // Sección de fotos polaroid (apagada a petición de Karen).
     date: false, // Sección "Nuestro día especial" (calendario) quitada a petición de Karen.
     itinerary: false, // Quitado a petición de Karen.
     banner: false,

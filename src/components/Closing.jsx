@@ -45,6 +45,7 @@ export default function Closing({ config, laceTop, laceBottom }) {
       <Countdown event={event} copy={copy} />
 
       <p className="closing__names">{couple.names.join(` ${couple.connector} `)}</p>
+      {copy.signature && <p className="closing__signature">{copy.signature}</p>}
     </Section>
   );
 }

@@ -5,8 +5,11 @@ import { createRoot } from 'react-dom/client';
 import '@fontsource/forum/400.css';
 import '@fontsource/pinyon-script/400.css';
 import '@fontsource/great-vibes/400.css';
+import '@fontsource/mea-culpa/400.css';
+import '@fontsource/cinzel/400.css';
 import '@fontsource/cormorant-garamond/500.css';
 import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/cormorant-garamond/700.css';
 
 import './styles/variables.css';
 import './styles/global.css';
