@@ -3748,7 +3748,7 @@
   width: 30.24%;
   height: auto;
   z-index: 10;
-  transform: rotate(-45deg);
+  transform: translateX(-10px) rotate(-45deg);
   pointer-events: none;
 }
 
@@ -3797,15 +3797,30 @@
 
 /* RSVP: quita el espacio vacío bajo el sobre (el escenario sube 112 px; el sobre queda a 64 px del borde, igual que el padding). */
 .rsvp--sobre .rsvp__stage {
-  margin-bottom: -112px;
+  margin-bottom: -52px;
 }
 
 /* Despedida: firma "Con amor Sarah" al final de la sección. */
 #cierre.closing .closing__signature {
-  margin: 14px 0 0;
+  margin: 36px 0 0;
   font-family: var(--font-serif);
-  font-size: 15px;
+  font-size: 17px;
   font-style: italic;
   letter-spacing: 0.06em;
   color: var(--pal-lila-oscuro);
+}
+
+/* Celular: la paloma baja para quedar dentro del óvalo, separada de su borde; la tarjeta de confirmar es un poco más alta. */
+@media (max-width: 480px) {
+  .hero--lila .hero__cross {
+    top: -50px;
+  }
+  .rsvp--sobre .rsvp__card {
+    min-height: 186px;
+  }
+}
+
+/* RSVP: la tarjeta y las flores se corren 10 px a la izquierda (el sobre no se mueve). */
+.rsvp--sobre .rsvp__card {
+  transform: translateX(-10px);
 }
