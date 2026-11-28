@@ -4291,3 +4291,14 @@
 #confirmacion .rsvp__card {
   aspect-ratio: auto;
 }
+
+/* RSVP en celular: la tarjeta siempre queda dentro de la pantalla (centrada y con margen a los lados). */
+@media (max-width: 480px) {
+  #confirmacion .rsvp__card {
+    box-sizing: border-box;
+    left: 50%;
+    width: min(56%, calc(100vw - 48px));
+    max-width: calc(100vw - 48px);
+    transform: translateX(-50%);
+  }
+}
