@@ -3853,15 +3853,15 @@
   font-size: 48px;
 }
 
-/* Celular: el sobre, la tarjeta y las flores de RSVP se corren 8 px más a la izquierda. */
+/* Celular: el sobre, la tarjeta y las flores de RSVP se corren 18 px más a la izquierda (total 26 px extra desde el ajuste de 8 px). */
 @media (max-width: 480px) {
   .rsvp--sobre .rsvp__envelope {
-    transform: translate(-18px, -30px);
+    transform: translate(-36px, -30px);
   }
   .rsvp--sobre .rsvp__set {
-    transform: translate(-18px, 70px);
+    transform: translate(-36px, 70px);
   }
   .rsvp--sobre .rsvp__flowers {
-    transform: translateX(-18px) rotate(-45deg);
+    transform: translateX(-36px) rotate(-45deg);
   }
 }
