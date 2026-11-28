@@ -3803,10 +3803,10 @@
 /* Despedida: firma "Con amor Sarah" al final de la sección. */
 #cierre.closing .closing__signature {
   margin: 36px 0 0;
-  font-family: var(--font-serif);
-  font-size: 17px;
-  font-style: italic;
-  letter-spacing: 0.06em;
+  font-family: var(--font-script);
+  font-size: 30px;
+  font-style: normal;
+  letter-spacing: 0;
   color: var(--pal-lila-oscuro);
 }
 
