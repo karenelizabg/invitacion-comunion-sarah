@@ -59,7 +59,7 @@ const weddingConfig = {
       address: '',
       time: '15:00',
       photo: '',
-      mapsUrl: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Rancho La Cañita'),
+      mapsUrl: 'https://www.google.com/maps/place/19°45\'11.2%22N+104°17\'18.1%22W/@19.7529185,-104.2896806,18z/data=!4m4!3m3!8m2!3d19.7531111!4d-104.2883611?authuser=1&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
     },
   ],
 
