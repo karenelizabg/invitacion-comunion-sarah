@@ -79,7 +79,7 @@ const weddingConfig = {
       title: 'Queridos familiares y amigos!', // Título con inicial caligráfica, arriba del párrafo.
       // Texto de la familia (palabra por palabra).
       paragraphs: [
-        'Con mucha alegría quiero invitarlos a compartir conmigo un momento muy especial en mi vida: mi Primera Comunión, en la que recibiré por primera vez a Jesús en mi corazón.',
+        'Con mucha alegría quiero invitarlos a compartir conmigo un momento muy especial en mi vida, mi primera comunión, en la que recibiré por primera vez a Jesús en mi corazón.',
       ],
       family: [
         { label: 'Mis padres', value: ['Daniela Jahel Covarrubias García', 'Jesús Benavides Mora'] },
