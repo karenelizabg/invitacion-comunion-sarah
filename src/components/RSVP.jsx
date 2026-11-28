@@ -34,14 +34,11 @@ export default function RSVP({ config, laceTop, laceBottom }) {
   const base = import.meta.env.BASE_URL;
   return (
     <Section id="confirmacion" tone="ivory" className={`rsvp rsvp--sobre${open ? ' rsvp--open' : ''}`} laceTop={laceTop} laceBottom={laceBottom} labelledBy="rsvp-title">
-      {/* Capas del sobre (todas del mismo lienzo): sobre abierto, encaje y tarjeta. */}
+      {/* Capas del sobre: sobre (fondo), tarjeta (encima) y sello centrado arriba. Sin encaje. */}
       <div className="rsvp__stage">
         <img className="rsvp__layer rsvp__envelope" src={`${base}images/rsvp-sobre-recorte.png`} alt="" aria-hidden="true" />
-        {/* Flores blancas sobre la esquina inferior izquierda del sobre (debajo de la tarjeta). */}
+        {/* Flores blancas sobre la esquina inferior izquierda del sobre. */}
         <img className="rsvp__flowers" src={`${base}images/nuevaflor.png`} alt="" aria-hidden="true" />
-        {/* Encaje y tarjeta forman un solo componente, bajado 40 px sobre el sobre. */}
-        <div className="rsvp__set">
-          <img className="rsvp__lace" src={`${base}images/rsvp-encaje-horizontal.png`} alt="" aria-hidden="true" />
         <div className="rsvp__card">
           <SectionTitle id="rsvp-title" className="rsvp__title" text={rsvp.title} />
           {rsvp.lead && (
@@ -94,7 +91,6 @@ export default function RSVP({ config, laceTop, laceBottom }) {
           )}
         </div>
         <img className="rsvp__seal" src={`${base}images/rsvp-sello.png`} alt="" aria-hidden="true" />
-        </div>
       </div>
     </Section>
   );
