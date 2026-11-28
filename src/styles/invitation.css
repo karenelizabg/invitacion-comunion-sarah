@@ -4244,3 +4244,26 @@
   border: 1px solid #7a5ba0;
   box-sizing: content-box;
 }
+
+/* Apertura: el sello dorado muestra el número de pases. */
+.opening .env__seal {
+  position: absolute;
+  pointer-events: none;
+}
+.opening .env__seal-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.opening .env__seal-num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 34%;
+  font-weight: 600;
+  color: #6e4f1f;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.4);
+}

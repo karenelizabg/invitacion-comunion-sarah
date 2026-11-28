@@ -10,6 +10,9 @@ import { coupleLabel } from '../utils/dates';
 export default function Opening({ config, onOpen, onReveal }) {
   const [phase, setPhase] = useState('closed');
   const { couple, opening } = config;
+  // Número de pases: del enlace (?pases=1 a 5) o, si no hay, de la configuración.
+  const urlPasses = Number(new URLSearchParams(window.location.search).get('pases'));
+  const passes = Number.isInteger(urlPasses) && urlPasses >= 1 && urlPasses <= 5 ? urlPasses : Number(config.content.rsvp.passes) || 1;
 
   useEffect(() => {
     if (phase === 'gone') return undefined;
@@ -52,7 +55,10 @@ export default function Opening({ config, onOpen, onReveal }) {
           <div className="env__lace env__lace--left" />
           <div className="env__lace env__lace--right" />
         </div>
-        <img className="env__seal" src={`${import.meta.env.BASE_URL}images/rsvp-sello.png`} alt="" aria-hidden="true" />
+        <div className="env__seal" aria-hidden="true">
+          <img className="env__seal-img" src={`${import.meta.env.BASE_URL}images/rsvp-sello.png`} alt="" />
+          <span className="env__seal-num">{passes}</span>
+        </div>
         {/* Toda la superficie del sobre es el botón de abrir. */}
         <button type="button" className="env__hit" onClick={open} aria-label={opening.button} />
         <p className="env__hint" aria-hidden="true">{opening.button}</p>
