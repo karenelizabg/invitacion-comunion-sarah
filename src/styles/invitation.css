@@ -4267,3 +4267,27 @@
   color: #6e4f1f;
   text-shadow: 0 1px 0 rgb(255 255 255 / 0.4);
 }
+
+/* RSVP: el botón no se sale de la tarjeta en celular (el ancho incluye el padding). */
+#confirmacion .rsvp__card .btn.btn--light {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* RSVP: la tarjeta crece con el formulario en celular (no se queda con la altura fija). */
+#confirmacion .rsvp__card {
+  height: auto !important;
+  max-height: none;
+  min-height: 240px;
+  overflow: visible;
+}
+
+/* RSVP: la tarjeta es absoluta con top y bottom; sin "bottom" su altura sigue al contenido (formulario abierto). */
+#confirmacion .rsvp__card {
+  bottom: auto;
+}
+
+/* RSVP: la tarjeta no tiene proporción fija (la altura sigue al formulario al abrirlo). */
+#confirmacion .rsvp__card {
+  aspect-ratio: auto;
+}
