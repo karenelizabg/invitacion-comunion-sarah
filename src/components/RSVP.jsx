@@ -1,3 +1,4 @@
+import { getPasses } from '../utils/passes';
 import { useState } from 'react';
 import { Section, SectionTitle, Button } from './ui';
 import { coupleLabel, fill, formatLongDate, formatTime } from '../utils/dates';
@@ -8,9 +9,7 @@ export default function RSVP({ config, laceTop, laceBottom }) {
   const [name, setName] = useState('');
   const [count, setCount] = useState('1');
   const [error, setError] = useState('');
-  // Número de pases: viene del enlace (?pases=1 a 5) o, si no hay, de la configuración.
-  const urlPasses = Number(new URLSearchParams(window.location.search).get('pases'));
-  const passes = Number.isInteger(urlPasses) && urlPasses >= 1 && urlPasses <= 5 ? urlPasses : Number(rsvp.passes) || 1;
+  const passes = getPasses(rsvp.passes);
   const maxPasses = passes;
   const leadStrongText = `${passes} ${passes === 1 ? 'PASE' : 'PASES'}`;
 

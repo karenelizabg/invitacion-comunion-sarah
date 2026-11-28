@@ -1,3 +1,4 @@
+import { getPasses } from '../utils/passes';
 import { useEffect, useState } from 'react';
 import { coupleLabel } from '../utils/dates';
 
@@ -10,9 +11,7 @@ import { coupleLabel } from '../utils/dates';
 export default function Opening({ config, onOpen, onReveal }) {
   const [phase, setPhase] = useState('closed');
   const { couple, opening } = config;
-  // Número de pases: del enlace (?pases=1 a 5) o, si no hay, de la configuración.
-  const urlPasses = Number(new URLSearchParams(window.location.search).get('pases'));
-  const passes = Number.isInteger(urlPasses) && urlPasses >= 1 && urlPasses <= 5 ? urlPasses : Number(config.content.rsvp.passes) || 1;
+  const passes = getPasses(config.content.rsvp.passes);
 
   useEffect(() => {
     if (phase === 'gone') return undefined;
