@@ -155,8 +155,12 @@ const weddingConfig = {
   /* ── Confirmación de asistencia ─────────────────────────────────────────── */
   rsvp: {
     title: 'Confirma asistencia',
-    lead: 'Me daría mucha alegría contar con tu presencia.',
-    leadStrong: '',
+    lead: 'Hemos reservado',
+    leadStrong: '2 PASES',
+    leadTail: 'para ti. Nos encantaría contar con tu presencia en este día tan especial.',
+    // Pases incluidos en la invitación (cambiar por el número correcto).
+    passes: 2,
+    passesText: 'Hemos reservado para ti {n} lugares',
     message: 'Queremos que este día sea inolvidable, por eso te pedimos confirmar tu asistencia',
     // Fecha límite (AAAA-MM-DD). PROVISIONAL: confirmar con la familia.
     deadline: '2026-12-12',
