@@ -3824,3 +3824,31 @@
 .rsvp--sobre .rsvp__card {
   transform: translateX(-10px);
 }
+
+/* Apertura (restaurada): fondo lila de flores, sobre blanco con sello dorado, tarjeta morada y textos grandes. */
+.opening {
+  background:
+    linear-gradient(rgb(220 211 232 / 0.6), rgb(220 211 232 / 0.6)),
+    url('/images/flores-lila.jpg') center / 736px auto repeat;
+}
+.opening .env {
+  --cream: #ffffff;  /* solapa y bolsillo inferior: blanco */
+  --shade: #f4f1ec;  /* bolsillos laterales */
+  --deep: #ffffff;   /* fondo interior del sobre */
+}
+.opening .env__title,
+.opening .env__hint {
+  color: var(--mauve);
+}
+.opening .env__letter {
+  background: var(--pal-lila-oscuro) url('/images/papel-textura.jpg') center / cover no-repeat;
+  background-blend-mode: multiply;
+  color: #ffffff;
+  outline-color: rgb(255 255 255 / 0.3);
+}
+.opening .env__letter-tag {
+  font-size: 17px;
+}
+.opening .env__letter-names {
+  font-size: 48px;
+}
