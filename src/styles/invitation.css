@@ -3852,3 +3852,16 @@
 .opening .env__letter-names {
   font-size: 48px;
 }
+
+/* Celular: el sobre, la tarjeta y las flores de RSVP se corren 8 px más a la izquierda. */
+@media (max-width: 480px) {
+  .rsvp--sobre .rsvp__envelope {
+    transform: translate(-18px, -30px);
+  }
+  .rsvp--sobre .rsvp__set {
+    transform: translate(-18px, 70px);
+  }
+  .rsvp--sobre .rsvp__flowers {
+    transform: translateX(-18px) rotate(-45deg);
+  }
+}
