@@ -129,22 +129,22 @@ const weddingConfig = {
   },
 
   /* ── Fotos (desactivadas hasta tener las de Sarah) ──────────────────────── */
-  banner: { src: `${base}images/foto-bienvenida.webp`, alt: 'Sarah' },
-  locationPhoto: { src: `${base}images/foto-ubicacion.webp`, alt: 'Sarah' },
-  endPhoto: { src: `${base}images/galeria-2.webp`, alt: 'Sarah' },
+  banner: { src: `${base}images/foto-bienvenida.jpeg`, alt: 'Sarah' },
+  locationPhoto: { src: `${base}images/foto-ubicacion.jpeg`, alt: 'Sarah' },
+  endPhoto: { src: `${base}images/galeria-2.jpeg`, alt: 'Sarah' },
 
   /* ── Galería ────────────────────────────────────────────────────────────── */
   gallery: {
     title: '', // Sin título (vacío = no se muestra).
     photos: [
-      { src: `${base}images/galeria-3.webp`, alt: 'Foto 1', caption: '' },
-      { src: `${base}images/galeria-1.webp`, alt: 'Foto 2', caption: '' },
-      { src: `${base}images/galeria-5.webp`, alt: 'Foto 3', caption: '' },
-      { src: `${base}images/galeria-7.webp`, alt: 'Foto 4', caption: '' },
-      { src: `${base}images/galeria-4.webp`, alt: 'Foto 5', caption: '' },
-      { src: `${base}images/foto-final.webp`, alt: 'Foto 6', caption: '' },
-      { src: `${base}images/galeria-6.webp`, alt: 'Foto 7', caption: '' },
-      { src: `${base}images/galeria-8.webp`, alt: 'Foto 8', caption: '' },
+      { src: `${base}images/galeria-3.jpeg`, alt: 'Foto 1', caption: '' },
+      { src: `${base}images/galeria-1.jpeg`, alt: 'Foto 2', caption: '' },
+      { src: `${base}images/galeria-5.jpeg`, alt: 'Foto 3', caption: '' },
+      { src: `${base}images/galeria-7.jpeg`, alt: 'Foto 4', caption: '' },
+      { src: `${base}images/galeria-4.jpeg`, alt: 'Foto 5', caption: '' },
+      { src: `${base}images/foto-final.jpeg`, alt: 'Foto 6', caption: '' },
+      { src: `${base}images/galeria-6.jpeg`, alt: 'Foto 7', caption: '' },
+      { src: `${base}images/galeria-8.jpeg`, alt: 'Foto 8', caption: '' },
     ],
   },
 

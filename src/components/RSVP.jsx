@@ -36,7 +36,7 @@ export default function RSVP({ config, laceTop, laceBottom }) {
     <Section id="confirmacion" tone="ivory" className={`rsvp rsvp--sobre${open ? ' rsvp--open' : ''}`} laceTop={laceTop} laceBottom={laceBottom} labelledBy="rsvp-title">
       {/* Capas del sobre: sobre (fondo), tarjeta (encima) y sello centrado arriba. Sin encaje. */}
       <div className="rsvp__stage">
-        <img className="rsvp__layer rsvp__envelope" src={`${base}images/rsvp-sobre-recorte.webp`} alt="" aria-hidden="true" />
+        <img className="rsvp__layer rsvp__envelope" src={`${base}images/rsvp-sobre-recorte.png`} alt="" aria-hidden="true" />
         {/* Flores blancas sobre la esquina inferior izquierda del sobre. */}
         <img className="rsvp__flowers" src={`${base}images/nuevaflor.png`} alt="" aria-hidden="true" />
         <div className="rsvp__card">
@@ -90,7 +90,7 @@ export default function RSVP({ config, laceTop, laceBottom }) {
           </form>
           )}
         </div>
-        <img className="rsvp__seal" src={`${base}images/rsvp-sello.webp`} alt="" aria-hidden="true" />
+        <img className="rsvp__seal" src={`${base}images/rsvp-sello.png`} alt="" aria-hidden="true" />
       </div>
     </Section>
   );

@@ -14,7 +14,7 @@ export default function Opening({ config, onOpen, onReveal }) {
   // El sello se descarga y decodifica antes de que el invitado toque el sobre.
   useEffect(() => {
     const seal = new Image();
-    seal.src = `${import.meta.env.BASE_URL}images/rsvp-sello.webp`;
+    seal.src = `${import.meta.env.BASE_URL}images/rsvp-sello.png`;
     seal.decode?.().catch(() => {});
   }, []);
 
@@ -60,7 +60,7 @@ export default function Opening({ config, onOpen, onReveal }) {
           <div className="env__lace env__lace--right" />
         </div>
         <div className="env__seal" aria-hidden="true">
-          <img className="env__seal-img" src={`${import.meta.env.BASE_URL}images/rsvp-sello.webp`} alt="" fetchPriority="high" decoding="sync" />
+          <img className="env__seal-img" src={`${import.meta.env.BASE_URL}images/rsvp-sello.png`} alt="" fetchPriority="high" decoding="sync" />
         </div>
         {/* Toda la superficie del sobre es el botón de abrir. */}
         <button type="button" className="env__hit" onClick={open} aria-label={opening.button} />
