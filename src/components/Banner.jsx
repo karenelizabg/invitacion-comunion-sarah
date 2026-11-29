@@ -18,6 +18,11 @@ export function Banner(props) {
   return <Photo {...props} field="banner" id="foto" />;
 }
 
+/* Foto entre la ubicación y la galería. */
+export function LocationPhoto(props) {
+  return <Photo {...props} field="locationPhoto" id="foto-ubicacion" />;
+}
+
 /* Foto horizontal al final de la invitación. */
 export function EndPhoto(props) {
   return <Photo {...props} field="endPhoto" id="foto-final" />;

@@ -984,15 +984,67 @@
 }
 
 /* ═══ Galería ═══════════════════════════════════════════════════════════════ */
+/* Carrusel horizontal que se desliza con el dedo; no gira solo. */
 .gallery {
-  /* Mosaico de dos columnas con la proporción original de cada foto (sin recortar caras). */
-  columns: 2;
-  column-gap: 10px;
-  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+  margin: 30px -20px 0;
+  padding: 10px 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 20px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  list-style: none;
+}
+.gallery::-webkit-scrollbar {
+  display: none;
 }
 .gallery__item {
-  break-inside: avoid;
-  margin-bottom: 10px;
+  flex: 0 0 72%;
+  scroll-snap-align: start;
+}
+/* Flechas en las orillas del carrusel: círculo claro con chevron lila. */
+.gallery-wrap {
+  position: relative;
+}
+.gallery__arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.gallery__arrow:hover,
+.gallery__arrow:focus-visible {
+  background: none;
+  transform: translateY(-50%) scale(1.08);
+}
+.gallery__arrow svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.gallery__arrow--prev {
+  left: 6px;
+}
+.gallery__arrow--next {
+  right: 6px;
 }
 .gallery__btn {
   display: block;
@@ -1006,7 +1058,8 @@
 .gallery__btn img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 460px;
+  object-fit: cover;
   transition: transform 0.6s var(--ease);
 }
 .gallery__btn:hover img {
@@ -2158,6 +2211,22 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+/* Entrada de la portada al abrir el sobre: el óvalo crece y aparece con un giro suave. */
+@keyframes hero-in {
+  from { opacity: 0; transform: scale(0.9) rotate(-3deg); }
+  to { opacity: 1; transform: none; }
+}
+.js-reveal .hero__oval.is-visible {
+  animation: hero-in 1.6s var(--ease) var(--reveal-delay, 0s) both;
+}
+/* La paloma hace un zoom suave al aparecer la portada. */
+@keyframes dove-zoom {
+  from { transform: scale(0.8); }
+  to { transform: scale(1); }
+}
+.js-reveal .hero__oval.is-visible .hero__cross {
+  animation: dove-zoom 2.2s var(--ease) 0.5s both;
 }
 /* Forma de la portada (SVG dentro de .hero__oval): fondo lila sólido y doble línea. */
 .hero__shape {
@@ -3596,7 +3665,6 @@
 }
 #ubicacion.venues {
   background:
-    linear-gradient(180deg, rgba(155, 139, 180, 0) 72%, #9b8bb4 100%),
     linear-gradient(rgba(20, 12, 35, 0.22), rgba(20, 12, 35, 0.22)),
     url('/images/fondoubi.jpg') center / cover no-repeat;
 }

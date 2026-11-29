@@ -6,7 +6,7 @@ import Welcome from './components/Welcome';
 import Polaroids from './components/Polaroids';
 import DateSection from './components/DateSection';
 import Itinerary from './components/Itinerary';
-import { Banner, EndPhoto } from './components/Banner';
+import { Banner, LocationPhoto, EndPhoto } from './components/Banner';
 import Location from './components/Location';
 import DressCode from './components/DressCode';
 import Gallery from './components/Gallery';
@@ -32,6 +32,7 @@ const SECTIONS = [
   { key: 'dressCode', tone: 'ivory', Component: DressCode },
   { key: 'gallery', tone: 'ivory', Component: Gallery },
   { key: 'rsvp', tone: 'olive', Component: RSVP },
+  { key: 'locationPhoto', tone: 'photo', Component: LocationPhoto },
   { key: 'gifts', tone: 'ivory', Component: Gifts },
   { key: 'closing', tone: 'olive', Component: Closing },
   { key: 'endPhoto', tone: 'photo', Component: EndPhoto },
@@ -79,7 +80,7 @@ export default function App({ config }) {
 
         {/* Sin encaje en toda la invitación (Karen lo pidió). */}
         {active.map(({ key, Component }) => (
-          <Component key={key} config={config} held={!revealed} laceTop={key === 'welcome' || key === 'closing'} laceBottom={key === 'welcome'} />
+          <Component key={key} config={config} held={!revealed} laceTop={key === 'welcome' || key === 'closing'} laceBottom={key === 'welcome' || key === 'closing'} />
         ))}
       </main>
     </>

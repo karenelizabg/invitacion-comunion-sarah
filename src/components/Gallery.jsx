@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Section, SectionTitle } from './ui';
 
@@ -11,6 +11,19 @@ export default function Gallery({ config, laceTop, laceBottom }) {
   const [open, setOpen] = useState(null); // índice de la foto abierta o null
 
   const step = useCallback((dir) => setOpen((i) => (i === null ? i : (i + dir + photos.length) % photos.length)), [photos.length]);
+
+  // Botones del carrusel: avanza a la siguiente foto; de la última vuelve a la primera.
+  const listRef = useRef(null);
+  const slide = (dir) => {
+    const el = listRef.current;
+    if (!el) return;
+    const items = [...el.children];
+    const base = el.getBoundingClientRect().left;
+    const pos = items.map((it) => it.getBoundingClientRect().left - base + el.scrollLeft);
+    const cur = pos.reduce((best, p, k) => (Math.abs(p - el.scrollLeft - 20) < Math.abs(pos[best] - el.scrollLeft - 20) ? k : best), 0);
+    const next = (cur + dir + items.length) % items.length;
+    el.scrollTo({ left: pos[next] - 20, behavior: 'smooth' });
+  };
 
   useEffect(() => {
     if (open === null) return undefined;
@@ -28,19 +41,31 @@ export default function Gallery({ config, laceTop, laceBottom }) {
   }, [open, step]);
 
   return (
-    <Section id="galeria" tone="ivory" laceTop={laceTop} laceBottom={laceBottom} labelledBy="gallery-title">
-      <SectionTitle id="gallery-title" text={title} />
+    <Section id="galeria" tone="ivory" laceTop={laceTop} laceBottom={laceBottom} labelledBy={title ? 'gallery-title' : undefined}>
+      {title && <SectionTitle id="gallery-title" text={title} />}
 
       {photos.length > 0 && (
-        <ul className="gallery">
-          {photos.map((photo, i) => (
-            <li key={photo.src} className="gallery__item">
-              <button type="button" className="gallery__btn" onClick={() => setOpen(i)} aria-label={photo.alt || `Foto ${i + 1}`}>
-                <img src={photo.src} alt={photo.alt || ''} loading="lazy" decoding="async" />
+        <div className="gallery-wrap">
+          <ul className="gallery" ref={listRef}>
+            {photos.map((photo, i) => (
+              <li key={photo.src} className="gallery__item">
+                <button type="button" className="gallery__btn" onClick={() => setOpen(i)} aria-label={photo.alt || `Foto ${i + 1}`}>
+                  <img src={photo.src} alt={photo.alt || ''} loading="lazy" decoding="async" />
+                </button>
+              </li>
+            ))}
+          </ul>
+          {photos.length > 1 && (
+            <>
+              <button type="button" className="gallery__arrow gallery__arrow--prev" onClick={() => slide(-1)} aria-label="Foto anterior">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" /></svg>
               </button>
-            </li>
-          ))}
-        </ul>
+              <button type="button" className="gallery__arrow gallery__arrow--next" onClick={() => slide(1)} aria-label="Foto siguiente">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" /></svg>
+              </button>
+            </>
+          )}
+        </div>
       )}
 
       {open !== null && createPortal(
