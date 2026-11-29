@@ -1010,7 +1010,7 @@
 }
 .gallery__arrow {
   position: absolute;
-  top: 40%;
+  top: 50%;
   z-index: 2;
   display: grid;
   place-items: center;
