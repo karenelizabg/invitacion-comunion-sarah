@@ -90,7 +90,7 @@ export default function RSVP({ config, laceTop, laceBottom }) {
           </form>
           )}
         </div>
-        <img className="rsvp__seal" src={`${base}images/rsvp-sello.png`} alt="" aria-hidden="true" />
+        <img className="rsvp__seal" src={`${base}images/rsvp-sello.webp`} alt="" aria-hidden="true" />
       </div>
     </Section>
   );
