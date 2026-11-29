@@ -25,6 +25,15 @@ export default function Gallery({ config, laceTop, laceBottom }) {
     el.scrollTo({ left: pos[next] - 20, behavior: 'smooth' });
   };
 
+  // Precarga todas las fotos al entrar: el carrusel y el visor no esperan al descargarlas.
+  useEffect(() => {
+    photos.forEach((photo) => {
+      const img = new Image();
+      img.src = photo.src;
+      img.decode?.().catch(() => {});
+    });
+  }, [photos]);
+
   useEffect(() => {
     if (open === null) return undefined;
     const onKey = (e) => {
@@ -50,7 +59,7 @@ export default function Gallery({ config, laceTop, laceBottom }) {
             {photos.map((photo, i) => (
               <li key={photo.src} className="gallery__item">
                 <button type="button" className="gallery__btn" onClick={() => setOpen(i)} aria-label={photo.alt || `Foto ${i + 1}`}>
-                  <img src={photo.src} alt={photo.alt || ''} loading="lazy" decoding="async" />
+                  <img src={photo.src} alt={photo.alt || ''} decoding="async" />
                 </button>
               </li>
             ))}
